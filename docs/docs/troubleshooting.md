@@ -20,6 +20,12 @@ Try to turn off the "Hardware Accelerated GPU Scheduling" (HAGS).
 **How-To:** <https://obsproject.com/kb/hags>  
 **Note:** If HAGS is disabled, the DLSS Framegen may not work.  
 
+## Linux: The overlay does not show up on Wayland
+Try one of the following workarounds:  
+1. Use Gamescope, see [How-To](features.md/#gamescope-setup-linux).  
+2. Launch the game directly with the `--x11` flag:  
+`./linux64/aces --x11`  
+
 ## Not working with DEV server
 WTRTI may not work if a vehicle does **not** have a cockpit or the game client is **Minimal**, causing some information to be missing in the game telemtery.  
 As a workaround, you can try enabling **"Handle data in every game mode"** (**Settings -> Advanced tab**).  
